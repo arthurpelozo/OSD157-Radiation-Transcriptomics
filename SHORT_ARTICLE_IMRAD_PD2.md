@@ -59,7 +59,7 @@ Two reproducibility layers were performed.
 Confidence-interval-oriented visualization was generated for top neurodegeneration-relevant modules to pair effect size with uncertainty.
 
 ### Reporting conventions
-All major claims were tied to quantitative outputs from workspace evidence tables and figures. Where data were unavailable (for example, external clinical outcomes), no inference was made.
+Every major claim is tied to a number in the result tables. Where data were unavailable (for example, external clinical outcomes), no inference was made.
 
 ## Results
 ### Dataset coverage and global signal burden
@@ -110,8 +110,8 @@ Overall, the evidence supports a conservative but meaningful claim: radiation in
 1. Donor sample size was small (n = 5), limiting precision for weaker effects and subgroup interpretations.
 2. PBMC is a peripheral compartment and cannot substitute for direct neural tissue inference.
 3. Pathway overlap can induce dependence among tests and can blur semantic boundaries between modules.
-4. Ortholog-sensitive interpretation was performed within available workspace evidence; comprehensive external remapping pipelines were not fully available in current runtime evidence.
-5. Clinical endpoints were not available in current workspace evidence, preventing translational risk calibration.
+4. Module genes were mapped from mouse to human with the orthologs at hand; a full external remapping was not run.
+5. The dataset has no clinical endpoints, so the risk score cannot be calibrated.
 
 ## Conclusions
 Radiation produces robust dose-responsive transcriptomic remodeling in human PBMC. The dominant pattern is systems-level: stress/inflammatory and cell-fate modules are enriched, while maintenance/proteostasis programs are impoverished. Neurodegeneration-relevant signals are present as selective modules embedded in this broader architecture, not as a global Parkinson-like state.
@@ -119,4 +119,4 @@ Radiation produces robust dose-responsive transcriptomic remodeling in human PBM
 These findings support a reproducible molecular vulnerability framework for peripheral stress biology. They do not support diagnostic or clinical causality claims from PBMC alone. Future work should prioritize external replication, multi-timepoint designs, and cross-tissue integration to test persistence and translational relevance.
 
 ## Data and code availability statement
-All analyses in this article were derived from evidence available in the current workspace, including processed tables, reports, and scripts. Core evidence includes PD-focused summary tables, global module-scan outputs, and validated reproducibility tables. Analysis scripts implementing preprocessing, donor-aware modeling, pathway triangulation, global scanning, and reproducibility checks are available in the same project repository. External clinical outcome data were not available in current workspace evidence.
+The microarray data are public at the NASA Open Science Data Repository (OSD-157). This repository holds the article and the code of the first analysis, of December 2025. The scripts and result tables of the analysis reported here have not been added yet. No clinical outcome data were used.
